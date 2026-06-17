@@ -26,8 +26,8 @@ environment (`GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION`), with fallbacks in
 - **Challenge 5** is a multi-file project: open [`challenge-5/notebook.ipynb`](challenge-5/notebook.ipynb)
   and run top-to-bottom. Its Setup section installs deps and makes the `snow_agent` package
   importable (it uses the local files, or clones this repo if run standalone), then builds the
-  BigQuery RAG store, runs tests + evaluation, and deploys to Cloud Run. One manual step: a
-  Geocoding API key (the cell auto-creates or accepts a pasted one). See
+  BigQuery RAG store, runs tests + evaluation, and deploys to Cloud Run. The Geocoding API key
+  is created automatically (with a paste fallback only if key creation is restricted). See
   [`challenge-5/README.md`](challenge-5/README.md).
 - **Challenge 4** is built in the Google Cloud console (no notebook to run); the deliverable is
   the exported agent + screenshots — see [`challenge-4/README.md`](challenge-4/README.md).
