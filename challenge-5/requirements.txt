@@ -1,0 +1,15 @@
+google-genai
+google-adk
+uvicorn[standard]
+google-cloud-bigquery
+google-cloud-bigquery-connection
+google-cloud-resource-manager
+google-cloud-modelarmor
+google-cloud-dlp
+google-cloud-api-keys
+google-cloud-logging
+google-cloud-aiplatform[evaluation]
+pandas
+requests
+pytest
+ipytest

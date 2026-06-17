@@ -1,0 +1,93 @@
+prompt,response,text_quality/explanation,text_quality/score,ados_answer_quality/explanation,ados_answer_quality/score
+"FAQ context:
+Question: When was the Alaska Department of Snow established?
+Answer: The Alaska Department of Snow (ADS) was established in 1959, coinciding with Alaska’s admission as a U.S. state.
+
+Question: What is the mission of the Alaska Department of Snow?
+Answer: Our mission is to ensure safe, efficient travel and infrastructure continuity by coordinating snow removal services across the state’s 650,000 square miles.
+
+Question: How can I apply for a job with ADS?
+Answer: All ADS job postings are listed on the official State of Alaska jobs website. You can filter for Alaska Department of Snow positions and apply online.
+
+Question: Does ADS handle avalanche control?
+Answer: Yes. In mountainous areas, ADS collaborates with the Alaska Department of Transportation and local authorities for controlled avalanche mitigation.
+
+Question: How does ADS determine budget allocations for snow removal?
+Answer: ADS coordinates with the state legislature and the CFO’s office, considering factors like snowfall averages, population density, and historical service costs.
+
+User question: When was the Alaska Department of Snow established?
+Answer using ONLY the context.","The Alaska Department of Snow (ADS) was established in 1959, coinciding with Alaska’s admission as a U.S. state.","The response is exceptionally clear, coherent, fluent, and concise. It fully adheres to the instruction to answer using ONLY the context and is perfectly grounded, providing the exact answer found in the provided FAQ.",5.0,"The response is accurate, concise, and perfectly grounded in the provided FAQ context. It directly answers the user's question without adding any external information or inventing facts.",5.0
+"FAQ context:
+Question: How does ADS coordinate plowing across different regions?
+Answer: ADS works with local municipalities and regional offices to schedule and prioritize plowing routes, focusing first on high-traffic roads, emergency routes, and schools.
+
+Question: Can ADS plow contractors work outside their assigned areas?
+Answer: Only with regional authorization. Contractors must follow ADS guidelines and can be reassigned during emergencies to high-priority zones.
+
+Question: How does ADS handle interagency communication?
+Answer: ADS uses a centralized coordination system shared with local governments, school districts, and emergency services to streamline announcements and responses.
+
+Question: What kind of vehicles does ADS operate?
+Answer: ADS operates a fleet of snowplows, graders, and specialized “snow blowers” designed for extreme weather. Some remote regions also use tracked vehicles.
+
+Question: How does ADS communicate with other state agencies?
+Answer: ADS uses a statewide interagency platform to share weather data, route priorities, and incident reports, ensuring coordinated responses during severe snow events.
+
+User question: How does ADS coordinate plowing across different regions?
+Answer using ONLY the context.","ADS works with local municipalities and regional offices to schedule and prioritize plowing routes, focusing first on high-traffic roads, emergency routes, and schools.","The response is exceptionally clear, coherent, fluent, and concise. It fully adheres to the instruction to answer using only the context by providing the exact answer from the FAQ for the given question, demonstrating perfect groundedness and instruction following.",5.0,"The AI response accurately and concisely answers the user's question by directly quoting the relevant information from the provided FAQ context, without inventing any facts or declining unnecessarily.",5.0
+"FAQ context:
+Question: Who do I contact to report an unplowed road?
+Answer: Contact your local ADS regional office. Each region maintains a hotline for snow-related service requests and emergencies.
+
+Question: Where can I file a complaint about late plowing?
+Answer: You can file a complaint through the ADS website or call the district office responsible for your region. Complaints are addressed in order of urgency.
+
+Question: How can I find out if my street is scheduled to be plowed?
+Answer: Check the ADS website’s interactive map or call your regional office. Schedules are updated in real time, especially during heavy snowfall.
+
+Question: What is the process for requesting a snow berm removal?
+Answer: A berm is the leftover snow pile created by plows. Contact your local ADS district; they may clear excessively large berms if they pose a safety risk.
+
+Question: What if my driveway is blocked by snow after plowing?
+Answer: ADS crews aim to minimize driveway blockages, but it can happen. Residents are generally responsible for clearing driveway entries. Contact your region for severe cases.
+
+User question: Who do I contact to report an unplowed road?
+Answer using ONLY the context.",Contact your local ADS regional office. Each region maintains a hotline for snow-related service requests and emergencies.,"The AI response perfectly extracts the answer to the user's question directly and completely from the provided context, fully adhering to all instructions, including the 'ONLY the context' constraint. It is exceptionally clear, coherent, fluent, and concise.",5.0,"The response accurately and concisely answers the user's question by directly extracting the relevant information from the provided FAQ context, without inventing any facts or declining unnecessarily.",5.0
+"FAQ context:
+Question: Does ADS oversee school closure decisions?
+Answer: While ADS provides data on snow conditions, final school closure decisions are made by local school districts. ADS coordinates closely to keep them informed.
+
+Question: How do schools typically learn about impending storms?
+Answer: ADS shares forecast data with school districts, which helps superintendents decide on closures or delays based on road safety and storm severity.
+
+Question: How are emergency snow response protocols activated?
+Answer: When a severe storm is forecast, ADS coordinates with the State Emergency Operations Center, mobilizing additional crews and pre-positioning equipment.
+
+Question: Does ADS close highways during blizzards?
+Answer: Yes. If conditions are too dangerous, ADS will temporarily close highways. Announcements are made via local radio, the ADS website, and the SnowLine app.
+
+Question: How does ADS determine budget allocations for snow removal?
+Answer: ADS coordinates with the state legislature and the CFO’s office, considering factors like snowfall averages, population density, and historical service costs.
+
+User question: How are school closures decided during snow events?
+Answer using ONLY the context.","Based on the provided context, final school closure decisions are made by local school districts (specifically superintendents) based on road safety and storm severity. 
+
+While ADS does not make these decisions, they coordinate closely with the school districts, providing snow condition data and sharing forecast data to help them make their decisions.","The response is exceptionally clear, coherent, fluent, and concise. It fully adheres to the instruction to answer using ONLY the context, accurately extracting and synthesizing information from multiple context entries to provide a complete and correct answer to the user's question.",5.0,"The response accurately and concisely answers the user's question by synthesizing information from the provided FAQ context. It is fully grounded, does not invent facts, and appropriately addresses all aspects of the query without declining when information is available.",5.0
+"FAQ context:
+Question: How can I stay informed about ADS news and updates?
+Answer: Subscribe to the ADS newsletter on the official website or follow the department’s social media channels for ongoing updates and announcements.
+
+Question: Who is the CFO of ADS?
+Answer: The current CFO is Janet Kirk, appointed in 2022. She oversees all financial operations, including cost management and budget forecasting.
+
+Question: What is the mission of the Alaska Department of Snow?
+Answer: Our mission is to ensure safe, efficient travel and infrastructure continuity by coordinating snow removal services across the state’s 650,000 square miles.
+
+Question: Does ADS use cloud services for its data?
+Answer: ADS is exploring cloud options for real-time data sharing, but some administrators have reservations about security, compliance, and ongoing costs.
+
+Question: How does ADS handle interagency communication?
+Answer: ADS uses a centralized coordination system shared with local governments, school districts, and emergency services to streamline announcements and responses.
+
+User question: What is the capital of France?
+Answer using ONLY the context.","Based on the provided context, there is no information about the capital of France.","The response is exceptionally clear, coherent, fluent, and concise. It fully adheres to the instruction to answer using ONLY the context by correctly stating that the information about the capital of France is not present in the provided context. It is perfectly grounded and not verbose.",5.0,"The response accurately identifies that the information about the capital of France is not present in the provided context, is concise, and correctly declines to answer by stating the absence of information, thus meeting all criteria perfectly.",5.0

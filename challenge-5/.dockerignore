@@ -1,0 +1,13 @@
+# Keep the Cloud Run build context lean and avoid ADK scanning stale agent dirs.
+archive/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.ipynb
+eval_results.csv
+*.zip
+*:Zone.Identifier
+.git/
+.gitignore
+README.md
